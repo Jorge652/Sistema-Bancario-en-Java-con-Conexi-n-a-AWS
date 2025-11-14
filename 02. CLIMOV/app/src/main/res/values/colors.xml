@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="backgroub_color"> #b7e2ee</color>
+    <color name="main_color">#4ba5ff</color>
+    <color name="main_color_back">#FFFFFF</color>
+    <color name="btn_color_return">#f81a2e</color>
+</resources>
